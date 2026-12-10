@@ -1,16 +1,20 @@
-## Hi there 👋
 
-<!--
-**MethulHP/MethulHP** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<div align="center">
 
-Here are some ideas to get you started:
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:8B5CF6,50:3B82F6,100:06B6D4&height=200&section=header&text=HEY,%20I'M%20METHUL&fontSize=45&fontColor=ffffff&fontAlignY=38&animation=fadeIn&desc=AI%20%2F%20ML%20ENTHUSIAST%20%7C%20PYTHON%20DEVELOPER&descSize=16&descAlignY=60"/>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3000&pause=1000&color=36BCF7&center=true&vCenter=true&width=600&lines=Building+AI-Powered+Applications;Exploring+Machine+Learning;Learning+LLMs+%26+RAG;Turning+Ideas+Into+Code" />
+
+</div>
+
+---
+
+## 👨‍💻 About Me
+
+I'm an IT undergraduate passionate about Artificial Intelligence,
+Machine Learning, and software development.
+
+- 🔭 Exploring AI application development.
+- 🌱 Learning LLMs, RAG, and MLOps.
+- 💡 Interested in building practical AI-powered applications.
+- 🚀 Always learning and experimenting with new technologies.
